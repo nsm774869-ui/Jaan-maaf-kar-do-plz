@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Noor 🤍</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap');
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#fce2eb,#e0c3fc);
+    overflow:hidden;
+}
+
+.page{
+    display:none;
+    height:100vh;
+    padding:25px;
+    box-sizing:border-box;
+    text-align:center;
+}
+
+.active{display:block;}
+
+h1{
+    font-family:'Playfair Display',serif;
+    color:#5a0f2e;
+    font-size:2.2rem;
+}
+
+.continue{
+    margin-top:30px;
+    display:inline-block;
+    padding:12px 30px;
+    background:rgba(255,255,255,0.3);
+    backdrop-filter:blur(10px);
+    border-radius:30px;
+    font-size:1.1rem;
+    cursor:pointer;
+    color:#5a0f2e;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.arrow{
+    font-size:2rem;
+    animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+    50%{transform:translateY(10px);}
+}
+
+/* slider */
+.slider{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    padding:20px;
+}
+.card{
+    min-width:260px;
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(8px);
+    padding:20px;
+    border-radius:20px;
+    color:#5a0f2e;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* banner */
+.banner{
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(6px);
+    color:#fff;
+    padding:18px;
+    border-radius:25px;
+}
+
+.banner img{
+    width:100%;
+    border-radius:20px;
+    margin-top:12px;
+}
+
+/* long text */
+.long-text{
+    background:rgba(255,255,255,0.65);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:25px;
+    height:62vh;
+    overflow-y:auto;
+    text-align:left;
+    color:#4b1028;
+    line-height:1.7;
+    font-size:1rem;
+}
+
+/* shayari */
+.shayari{
+    font-family:'Playfair Display',serif;
+    font-size:1.4rem;
+    color:#5a0f2e;
+    margin-top:70px;
+}
+.love{
+    margin-top:45px;
+    font-size:2.2rem;
+    color:#8b1c44;
+    font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <h1>MAIN MAAFI MANGNA CHAHTA HUN<br>PLZ JAANA 🥺</h1>
+    <div class="arrow">⬇️</div>
+    <div class="continue" onclick="nextPage(2)">Continue</div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <h1>Dil se kuch kehna hai…</h1>
+    <div class="slider">
+        <div class="card">Tumhari khamoshi mujhe door nahi karti, bas aur zyada mehsoos karwati hai.</div>
+        <div class="card">Main ladna nahi chahta, main samajhna chahta hoon.</div>
+        <div class="card">Tumhare saamne main aksar baccha ban jaata hoon.</div>
+    </div>
+    <div class="continue" onclick="nextPage(3)">Continue</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <h1>Tumhare Naam 🤍</h1>
+
+    <div class="banner">
+        <strong>
+        NORR PLZZ MUJHE MAAF KAR DO<br>
+        MAIN AAP KA PYAARA BACCHA HUN NA 🥺
+        </strong>
+
+        <img src="https://i.pinimg.com/originals/5f/4c/3b/5f4c3b5f8f5c9c88f5f1f8b5e8c7d6b4.jpg">
+
+        <div style="margin-top:15px;">
+            <iframe width="100%" height="210"
+            src="https://www.youtube.com/embed/rjVOoCdsZsg?start=44&end=82&autoplay=1&controls=1"
+            frameborder="0" allow="autoplay"></iframe>
+        </div>
+    </div>
+
+    <div class="continue" id="songContinue" style="display:none" onclick="nextPage(4)">Continue</div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+<h1>Mera Dil Jo Kehna Chahta Hai</h1>
+
+<div class="long-text">
+Noor,
+
+Kabhi kabhi zindagi mein kuch cheezein hoti hain jo galat hone ke bawajood galat lagti nahi, bas adhoori lagti hain. Shayad meri baat bhi kuch aisi hi hai. Main ye sab likh raha hoon kisi shikayat ke liye nahi, balki isliye kyunki tum mere liye sirf ek insaan nahi ho — tum wo ehsaas ho jisme main apna har din mehsoos karta hoon.
+
+Tum jaanti ho, jab main tumse kuch chahta hoon, to wo sirf ek khwahish nahi hoti. Wo meri zarurat hoti hai, meri kamzori hoti hai, aur meri sachchai bhi. Tumhari ek tasveer, ek jhalak, mujhe sirf khushi nahi deti — wo mujhe yaad dilati hai ke main akela nahi hoon. Ke kahin koi hai jo mera apna hai.
+
+Pichhle kuch dinon mein jab wo ehsaas kam sa ho gaya, to dil ne sawaal pooch liye. Dimaag ne samjhaya, par dil thoda sa rooth gaya. Main maanta hoon, main perfect nahi hoon. Shayad zyada mehsoos karta hoon, shayad zyada chaah leta hoon. Lekin ye sab isliye hota hai kyunki tum meri zindagi ka wo hissa ho jise main khona imagine bhi nahi kar sakta.
+
+Main tum par koi bojh nahi banna chahta. Main tumhari khamoshi ko bhi samajhna chahta hoon. Bas kabhi kabhi mujhe bhi mehsoos ho jaata hai ke mujhe thoda sa tumhara sahaara chahiye. Tumhari ek muskurahat, ek tasveer, ya sirf ye ehsaas ke tum ho — kaafi hota hai.
+
+Main baccha hoon tumhare saamne. Zid karta hoon, mann karta hai, aur phir chup ho jaata hoon. Par is bacche ka dil sirf tumhare liye dhadakta hai. Agar meri kisi baat ne tumhe thoda sa bhi bhaari lagaya ho, to samajh lena ke wo meri mohabbat ki na-samajhi thi, meri be-adbi nahi.
+
+Main bas itna chahta hoon ke hum dono ek doosre ko samjhein, bina bole bhi. Tumhari marzi, tumhari space, sab mere liye important hai. Bas kabhi kabhi mujhe yaad dila dena ke main bhi tumhara hoon.
+
+Tum meri aadat ho, meri dua ho, aur meri sabse khoobsurat sachchai bhi.
+
+— Tumhara
+</div>
+
+<div class="continue" onclick="nextPage(5)">Continue</div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+    <div class="shayari">
+        Tumhara hona hi kaafi hai,<br>
+        har shikwa khamosh karne ke liye…<br>
+        aur tumhara saath,<br>
+        meri har kamzori se zyada khoobsurat hai.
+    </div>
+
+    <div class="love">I love you Noor 🤍</div>
+</div>
+
+<script>
+function nextPage(n){
+    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+    document.getElementById('page'+n).classList.add('active');
+}
+
+// show continue after song duration
+setTimeout(()=>{
+    document.getElementById("songContinue").style.display="inline-block";
+},38000);
+</script>
+
+</body>
+  </html>
